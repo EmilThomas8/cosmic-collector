@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Cosmic Collector 🚀</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Exo+2:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-rocket"></i> COSMIC COLLECTOR</h1>
+            <div class="score-board">
+                <div class="score">SCORE: <span id="score">0</span></div>
+                <div class="high-score">HIGH: <span id="high-score">0</span></div>
+                <div class="lives">LIVES: <span id="lives">3</span></div>
+            </div>
+        </header>
+
+        <div class="game-container">
+            <canvas id="gameCanvas"></canvas>
+            
+            <!-- Touch Controls (Auto-shown on touch devices) -->
+            <div class="touch-controls" id="touchControls">
+                <div class="joystick-area" id="joystickArea">
+                    <div class="joystick" id="joystick"></div>
+                </div>
+                <div class="action-buttons">
+                    <button class="action-btn boost-btn" id="boostBtn">
+                        <i class="fas fa-bolt"></i> BOOST
+                    </button>
+                    <button class="action-btn pause-btn" id="pauseBtn">
+                        <i class="fas fa-pause"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="controls-info">
+            <div class="control-item" id="keyboardInfo">
+                <i class="fas fa-keyboard"></i>
+                <span>Use <kbd>WASD</kbd> or <kbd>Arrow Keys</kbd> to move</span>
+            </div>
+            <div class="control-item" id="mouseInfo">
+                <i class="fas fa-mouse"></i>
+                <span>Click/Drag to move | Space to boost</span>
+            </div>
+            <div class="control-item" id="touchInfo">
+                <i class="fas fa-mobile-alt"></i>
+                <span>Use joystick & buttons to play</span>
+            </div>
+        </div>
+
+        <div class="game-controls">
+            <button id="startBtn" class="btn start-btn">
+                <i class="fas fa-play"></i> START GAME
+            </button>
+            <button id="resetBtn" class="btn reset-btn">
+                <i class="fas fa-redo"></i> RESET
+            </button>
+            <div class="sound-controls">
+                <button id="soundBtn" class="btn sound-btn">
+                    <i class="fas fa-volume-up"></i> SOUND
+                </button>
+                <button id="musicBtn" class="btn music-btn">
+                    <i class="fas fa-music"></i> MUSIC
+                </button>
+            </div>
+        </div>
+
+        <div class="instructions">
+            <h3><i class="fas fa-info-circle"></i> HOW TO PLAY</h3>
+            <ul>
+                <li>Collect <i class="fas fa-star" style="color: gold;"></i> Stars to score points</li>
+                <li>Avoid <i class="fas fa-times-circle" style="color: red;"></i> Asteroids</li>
+                <li>Use BOOST for speed bursts</li>
+                <li>Each level increases difficulty</li>
+            </ul>
+        </div>
+
+        <div class="game-status" id="gameStatus"></div>
+    </div>
+
+    <div class="mobile-warning" id="mobileWarning">
+        For best experience, rotate your device to landscape mode!
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
